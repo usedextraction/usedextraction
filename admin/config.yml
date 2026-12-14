@@ -40,7 +40,7 @@ collections:
               - { label: "Category", name: "category", widget: "select", options: ["Extraction", "Distillation", "Solvent Recovery", "Post Processing"] }
               - { label: "Sub-category (Extraction only)", name: "subcategory", widget: "select", options: ["", "Ethanol", "Hydrocarbon"], required: false, default: "", hint: "Only used for Extraction. Leave blank otherwise." }
               - { label: "Type", name: "type", widget: "string", required: false, hint: "e.g. Wiped Film Evaporator" }
-              - { label: "Status", name: "status", widget: "select", options: ["Available", "Pending", "Sold", "Hidden"], default: "Available", hint: "Choose 'Hidden' to take an item off the site without deleting it." }
+              - { label: "Status", name: "status", widget: "select", options: ["Available", "Coming Soon", "Pending", "Sold", "Hidden"], default: "Available", hint: "Choose 'Hidden' to take an item off the site without deleting it." }
               - { label: "Price", name: "price", widget: "string", required: false, hint: "e.g. $67,000. Leave blank to show 'Request Quote'." }
               - label: "Photos (gallery)"
                 name: "images"

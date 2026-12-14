@@ -1,23 +1,857 @@
 {
   "items": [
     {
-      "price": "$67,000",
-      "model": "KD6",
-      "throughput": [
-        "Terpene strip: 1 to 2 L/hr",
-        "First pass cannabinoid distillation: 1 L/hr"
-      ],
-      "slug": "chemtech-kd6-wiped-film",
-      "featured": true,
-      "manufacturer": "Chemtech",
+      "title": "Chemtech KD30 Stainless Short Path Wiped Film System",
+      "category": "Distillation",
+      "subcategory": "",
+      "type": "Short path wiped film distillation",
       "status": "Available",
-      "logistics": "Located in Anaheim, CA. Available for inspection by serious buyers. Buyer is responsible for pickup and transportation.",
-      "inspection": "Properly maintained and ready to work. Available for inspection by serious buyers.",
+      "price": "$125,000 OBO",
+      "images": [
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-1.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-2.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-3.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-4.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-5.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-6.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-7.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-8.jpg",
+        "/images/uploads/chemtech-kd30-short-path-wiped-film-9.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
       "location": "Anaheim, CA",
+      "manufacturer": "Chemtech Services, Inc.",
+      "model": "KD30",
+      "year": "",
+      "featured": true,
+      "tags": [
+        "Short Path",
+        "Wiped Film",
+        "Stainless",
+        "Complete Skid",
+        "Mokon Hot Oil",
+        "Danfoss VFDs"
+      ],
+      "short": "Production size stainless short path from Chemtech Services, all on one skid. Feed tank, three gear pumps on VFDs, cold trap, Mokon 3 zone hot oil and a full control panel. Runs about 15 L/hr on a terp strip and 8 L/hr on a main pass.",
+      "overview": "Chemtech Services out of Lockport, IL builds wiped film and short path stills, and the KD30 is their stainless production unit. This is a complete system on a stainless skid, not just a still body.\n\nCrude goes from a jacketed stainless feed tank through heat traced lines into the evaporator. The wiper drive sits up top and the condenser is internal, so it's a true short path. Distillate and residue each drop into a glass sight receiver with its own gear pump pulling off, and there's a stainless cold trap before the vacuum.\n\nThe control panel has Danfoss VFDs on the feed pump, residue pump, distillate pump and wiper, run and fault lights for the turbo and two vacuum pumps, a Leybold Graphix vacuum controller, E stop and main disconnect. Heat comes from a 3 zone Mokon hot oil system.\n\nReal world numbers: about 15 L/hr on a terp strip and 8 L/hr on a main pass.",
+      "throughput": [
+        "Terp strip: about 15 L/hr",
+        "Main pass: about 8 L/hr"
+      ],
+      "included": [
+        "KD30 evaporator with wiper drive and internal condenser",
+        "Jacketed stainless feed tank with heat traced lines",
+        "3 gear pumps, with glass sight receivers on distillate and residue",
+        "Stainless cold trap",
+        "Control panel with Danfoss VFDs and Leybold Graphix controller",
+        "Mokon 3 zone hot oil system",
+        "Vacuum pump stack shown in photos"
+      ],
       "specs": [
         {
           "label": "Manufacturer",
-          "value": "Chemtech"
+          "value": "Chemtech Services, Inc. (Lockport, IL)"
+        },
+        {
+          "label": "Model",
+          "value": "KD30"
+        },
+        {
+          "label": "Type",
+          "value": "Short path wiped film distillation"
+        },
+        {
+          "label": "Evaporator",
+          "value": "0.3 m², 316 stainless"
+        },
+        {
+          "label": "Throughput",
+          "value": "About 15 L/hr terp strip, 8 L/hr main pass"
+        },
+        {
+          "label": "Heating",
+          "value": "Mokon 3 zone hot oil system, 460V"
+        },
+        {
+          "label": "Pumps",
+          "value": "3 gear pumps (feed, distillate, residue) on Danfoss VFDs"
+        },
+        {
+          "label": "Wiper drive",
+          "value": "Danfoss VFD control"
+        },
+        {
+          "label": "Vacuum control",
+          "value": "Leybold Graphix controller, panel set up for a turbo and 2 vacuum pumps"
+        },
+        {
+          "label": "Frame",
+          "value": "Stainless skid"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "chemtech-kd30-short-path-wiped-film"
+    },
+    {
+      "title": "Pinnacle Stainless SRS 100 Rising Film Solvent Recovery Skid with Lattner 15 HP Steam Boiler",
+      "category": "Solvent Recovery",
+      "subcategory": "",
+      "type": "Rising film evaporator, ethanol recovery",
+      "status": "Available",
+      "price": "$32,000 OBO",
+      "images": [
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-1.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-2.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-3.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-4.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-5.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-6.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-7.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-8.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-9.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-10.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-11.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-12.jpg",
+        "/images/uploads/pinnacle-srs-100-rising-film-solvent-recovery-13.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Pinnacle Stainless",
+      "model": "SRS 100",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Rising Film",
+        "Ethanol Recovery",
+        "C1D2",
+        "Steam Heated",
+        "Boiler Included"
+      ],
+      "short": "Pinnacle's 100 L/hr ethanol recovery skid. Rising film, steam heated, C1D2 purged controls, and it comes with the Lattner natural gas steam boiler that ran it.",
+      "overview": "This is the Pinnacle Stainless SRS 100, their rising film solvent recovery skid. It's built to pull ethanol out of tincture fast and is rated around 100 L/hr. Steam heats the rising film column, vapor runs through the separator and into the plate condenser, and recovered ethanol pumps out to your tank.\n\nControls are a 2019 Peculiar Controls panel built for Pinnacle, rated Class I Div 2 Groups C and D with a Type Z purge. Touchscreen HMI, E stop, KNF explosion proof diaphragm vacuum pump, sight glasses and a flow meter. The whole skid sits on casters.\n\nWe're including the boiler too. It's a 2018 Lattner WLF, 15 HP, natural gas with a Riello burner, good for 518 lb/hr of steam. You'll just need a chiller for the condenser.",
+      "throughput": [
+        "Ethanol recovery: about 100 L/hr (Pinnacle rating)"
+      ],
+      "included": [
+        "SRS 100 skid with purged control panel and KNF vacuum pump",
+        "Lattner WLF 15 HP steam boiler with Riello burner"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Pinnacle Stainless (Denver, CO)"
+        },
+        {
+          "label": "Model",
+          "value": "SRS 100"
+        },
+        {
+          "label": "Type",
+          "value": "Rising film evaporator, ethanol recovery"
+        },
+        {
+          "label": "Recovery rate",
+          "value": "About 100 L/hr (Pinnacle rating)"
+        },
+        {
+          "label": "Heat",
+          "value": "Steam"
+        },
+        {
+          "label": "Control panel",
+          "value": "Peculiar Controls for Pinnacle Stainless, May 2019"
+        },
+        {
+          "label": "Electrical",
+          "value": "208 to 240V, 3 phase, 60 Hz, 15.3 max amps"
+        },
+        {
+          "label": "Hazardous location rating",
+          "value": "Class I Div 2, Groups C and D, T4, Type Z purge (12 SCFM at 60 psig)"
+        },
+        {
+          "label": "Vacuum pump",
+          "value": "KNF UN860.3FTI/EX diaphragm pump, 2019"
+        },
+        {
+          "label": "Frame",
+          "value": "Stainless on casters"
+        },
+        {
+          "label": "Boiler manufacturer",
+          "value": "Lattner Boiler Company (Cedar Rapids, IA)"
+        },
+        {
+          "label": "Boiler model",
+          "value": "WLF, built 2018"
+        },
+        {
+          "label": "Boiler size",
+          "value": "15 HP"
+        },
+        {
+          "label": "Boiler fuel",
+          "value": "Natural gas, Riello RX 250 S/PV burner"
+        },
+        {
+          "label": "Boiler input",
+          "value": "628 MBH max"
+        },
+        {
+          "label": "Boiler output",
+          "value": "518 lb/hr steam"
+        },
+        {
+          "label": "Boiler design pressure",
+          "value": "150 psi, ASME S stamp, National Board registered"
+        },
+        {
+          "label": "Boiler control power",
+          "value": "120V, 1 phase, 15 A"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "pinnacle-srs-100-rising-film-solvent-recovery"
+    },
+    {
+      "title": "Lanphan 15 Jacketed Ethanol Extraction Centrifuge",
+      "category": "Extraction",
+      "subcategory": "Ethanol",
+      "type": "Jacketed basket centrifuge",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-1.jpg",
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-2.jpg",
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-3.jpg",
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-4.jpg",
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-5.jpg",
+        "/images/uploads/lanphan-15-jacketed-ethanol-centrifuge-6.jpg"
+      ],
+      "condition": "As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Lanphan",
+      "model": "",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Jacketed",
+        "Explosion Proof Motor",
+        "Touchscreen",
+        "Crated"
+      ],
+      "short": "Jacketed stainless basket centrifuge for cold ethanol wash and spin dry. Explosion proof motor, Weinview touchscreen, up to 1500 RPM. Crated with filter bags.",
+      "overview": "Lanphan jacketed centrifuge set up for cold ethanol extraction. Drop the bag in, wash, then spin it dry at up to 1500 RPM. The jacket lets you run chilled fluid to hold temp, and there's an insulated blanket wrapped around the bowl.\n\nHinged stainless lid with clamp latches, a sight glass and tri clamp ports, plus a bottom drain. Ex rated motor, Weinview touchscreen on a swing arm, and a separate stainless electrical panel with power and E stop. The panel tag reads 3 kW, 220V 3 phase.\n\nIt's crated and ready to go, filter bags included.",
+      "throughput": [],
+      "included": [
+        "Centrifuge with jacket blanket",
+        "Weinview touchscreen controller",
+        "Stainless electrical panel",
+        "Filter bags",
+        "Shipping crate"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Lanphan"
+        },
+        {
+          "label": "Capacity",
+          "value": "15 lb"
+        },
+        {
+          "label": "Speed",
+          "value": "Up to 1500 RPM"
+        },
+        {
+          "label": "Jacket",
+          "value": "Yes, with insulated blanket"
+        },
+        {
+          "label": "Motor",
+          "value": "Explosion proof (Ex rated)"
+        },
+        {
+          "label": "Controls",
+          "value": "Weinview touchscreen, E stop"
+        },
+        {
+          "label": "Electrical",
+          "value": "3 kW, 220V, 3 phase (panel tag)"
+        },
+        {
+          "label": "Lid",
+          "value": "Hinged, clamp latches, sight glass, tri clamp ports"
+        },
+        {
+          "label": "Drain",
+          "value": "Bottom tri clamp drain"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "lanphan-15-jacketed-ethanol-centrifuge"
+    },
+    {
+      "title": "Delta Separations RFD-27 Rolled Film Short Path Distillation System",
+      "category": "Distillation",
+      "subcategory": "",
+      "type": "Rolled film short path distillation",
+      "status": "Pending",
+      "price": "$50,000",
+      "images": [
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-1.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-2.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-3.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-4.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-5.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-6.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-7.jpg",
+        "/images/uploads/delta-rfd-27-rolled-film-short-path-8.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Delta Separations",
+      "model": "RFD-27",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Rolled Film",
+        "Short Path",
+        "Julabo",
+        "Huber",
+        "Edwards Vacuum"
+      ],
+      "short": "Delta's 0.27 m² rolled film short path, built out in our shop with Julabo and Huber temp control and Edwards vacuum on a stainless cart. Delta rates it at about 4 to 5 L/hr.",
+      "overview": "The RFD-27 is Delta Separations' rolled film short path still. Instead of wiper blades it runs rollers, which lay down a thin, even film across the 0.27 m² evaporator. 316L stainless body, jacketed feed tank up top, external cold trap, and two stainless collection cans for distillate and residue. Delta rates it at about 4 to 5 L/hr with one operator.\n\nWe built this one out in our shop with good supporting gear: a Julabo SL 12 heating circulator, a Huber circulator with a Pilot ONE controller on the feed, a Julabo refrigerated circulator, an Edwards E2M30 rotary vane pump, a gear feed pump and a digital vacuum gauge. It's all mounted on one stainless rolling cart.",
+      "throughput": [
+        "About 4 to 5 L/hr (Delta rating)"
+      ],
+      "included": [
+        "RFD-27 evaporator with roller drive",
+        "Jacketed feed tank and gear feed pump",
+        "Cold trap and 2 stainless collection cans",
+        "Julabo SL 12 heating circulator",
+        "Huber circulator with Pilot ONE controller",
+        "Julabo refrigerated circulator",
+        "Edwards E2M30 vacuum pump and digital vacuum gauge",
+        "Stainless rolling cart"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Delta Separations"
+        },
+        {
+          "label": "Model",
+          "value": "RFD-27"
+        },
+        {
+          "label": "Type",
+          "value": "Rolled film short path distillation"
+        },
+        {
+          "label": "Evaporator",
+          "value": "0.27 m², 316L stainless"
+        },
+        {
+          "label": "Throughput",
+          "value": "About 4 to 5 L/hr (Delta rating)"
+        },
+        {
+          "label": "Feed",
+          "value": "Jacketed feed tank, 5 L (Delta spec)"
+        },
+        {
+          "label": "Collection",
+          "value": "2 stainless collection cans, 7.5 L (Delta spec)"
+        },
+        {
+          "label": "Heating",
+          "value": "Julabo SL 12 heating circulator, Huber Pilot ONE circulator on the feed"
+        },
+        {
+          "label": "Cooling",
+          "value": "Julabo refrigerated circulator"
+        },
+        {
+          "label": "Vacuum",
+          "value": "Edwards E2M30 rotary vane pump, cold trap, digital vacuum gauge"
+        },
+        {
+          "label": "Frame",
+          "value": "Stainless cart on casters"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "delta-rfd-27-rolled-film-short-path"
+    },
+    {
+      "title": "UIC KDL 5 Glass Short Path Wiped Film Lab System",
+      "category": "Distillation",
+      "subcategory": "",
+      "type": "Short path wiped film, borosilicate glass",
+      "status": "Available",
+      "price": "$30,000",
+      "images": [
+        "/images/uploads/uic-kdl-5-glass-short-path-1.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "UIC GmbH",
+      "model": "KDL 5",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Glass Short Path",
+        "Lab Scale",
+        "Julabo",
+        "German Built"
+      ],
+      "short": "German built UIC KDL 5 glass short path on UIC's stainless frame, with Julabo heating and chilling and the control box. Good for R&D, small batches or dialing in a process before you scale up.",
+      "overview": "UIC in Germany is one of the original short path companies, and the KDL 5 is their glass lab unit. Borosilicate glass evaporator with an internal condenser and wiper, so you can watch the film the whole run. UIC rates their KDL lab units down to 0.001 mbar with heating up to 350°C on thermal oil.\n\nThis one comes on UIC's stainless frame on casters with the control box, Julabo heating circulators and a Julabo chiller.",
+      "throughput": [],
+      "included": [
+        "KDL 5 glass short path with wiper drive",
+        "UIC stainless frame and control box",
+        "Julabo heating circulators and Julabo chiller"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "UIC GmbH (Germany)"
+        },
+        {
+          "label": "Model",
+          "value": "KDL 5"
+        },
+        {
+          "label": "Type",
+          "value": "Short path wiped film, borosilicate glass"
+        },
+        {
+          "label": "Vacuum",
+          "value": "Down to 0.001 mbar (UIC KDL rating)"
+        },
+        {
+          "label": "Max heating temp",
+          "value": "350°C with thermal oil (UIC KDL rating)"
+        },
+        {
+          "label": "Heating and cooling",
+          "value": "Julabo circulators"
+        },
+        {
+          "label": "Frame",
+          "value": "UIC stainless frame on casters"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "uic-kdl-5-glass-short-path"
+    },
+    {
+      "title": "G&D Chillers Air Cooled Process Chiller",
+      "category": "Extraction",
+      "subcategory": "",
+      "type": "Air cooled packaged process chiller",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/gd-chillers-air-cooled-process-chiller-1.jpg",
+        "/images/uploads/gd-chillers-air-cooled-process-chiller-2.jpg",
+        "/images/uploads/gd-chillers-air-cooled-process-chiller-3.jpg",
+        "/images/uploads/gd-chillers-air-cooled-process-chiller-4.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "G&D Chillers",
+      "model": "GD-14H-2LC",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Chiller",
+        "Air Cooled",
+        "R404A",
+        "208-240V 3 Phase"
+      ],
+      "short": "Industrial G&D process chiller with a two fan air cooled condenser mounted on top. G&D has been building chillers since 1993 for wine, brewing and extraction.",
+      "overview": "G&D Chillers has been building glycol chillers since 1993, and they make a low temp line for extraction. This is a full size packaged unit with the air cooled condenser section mounted right on top. Two fans, chiller base underneath with service doors, and control power and chiller start/stop switches on the front.\n\nIt sits on its own base and moves with a forklift. Reach out for the full nameplate specs.",
+      "throughput": [],
+      "included": [
+        "G&D chiller with top mounted air cooled condenser"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "G&D Chillers"
+        },
+        {
+          "label": "Model",
+          "value": "GD-14H-2LC (nameplate)"
+        },
+        {
+          "label": "Type",
+          "value": "Air cooled packaged process chiller"
+        },
+        {
+          "label": "Condenser",
+          "value": "Two fan air cooled, top mounted"
+        },
+        {
+          "label": "Controls",
+          "value": "Control power and chiller start/stop switches on the front"
+        },
+        {
+          "label": "Electrical",
+          "value": "208 to 240V, 3 phase, 60 Hz, 93.7 A minimum circuit (nameplate)"
+        },
+        {
+          "label": "Compressors",
+          "value": "2 x 7 HP (nameplate)"
+        },
+        {
+          "label": "Condenser fans",
+          "value": "2 x 0.5 HP (nameplate)"
+        },
+        {
+          "label": "Pump",
+          "value": "3 HP (nameplate)"
+        },
+        {
+          "label": "Refrigerant",
+          "value": "R404A, 24 lb x 2 (nameplate)"
+        },
+        {
+          "label": "Reservoir",
+          "value": "50 gal (nameplate)"
+        },
+        {
+          "label": "Enclosure",
+          "value": "NEMA 3R, outdoor use (nameplate)"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "gd-chillers-air-cooled-process-chiller"
+    },
+    {
+      "title": "Cascade TVO-5 Vacuum Oven",
+      "category": "Post Processing",
+      "subcategory": "",
+      "type": "Vacuum oven",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/cascade-tvo-5-vacuum-oven-1.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Cascade TEK (Cascade Sciences)",
+      "model": "TVO-5",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Vacuum Oven",
+        "4.5 cu ft",
+        "Watlow Controller",
+        "Stainless Interior"
+      ],
+      "short": "Cascade TVO-5 benchtop vacuum oven, 4.5 cu ft. Watlow ramp and soak control, stainless interior, glass door, up to 220°C. Built for purging and drying.",
+      "overview": "The TVO-5 is Cascade's largest benchtop vacuum oven. 4.5 cu ft chamber, stainless interior, full glass viewing door and 3 adjustable aluminum shelves.\n\nTemp runs off a Watlow programmable ramp and soak controller with a separate digital over temp cutoff. Vacuum and purge valves are right on the front panel, and the purge is set up for nitrogen backfill. Cascade rates temp stability at ±0.25°C at 150°C.",
+      "throughput": [],
+      "included": [
+        "Cascade TVO-5 vacuum oven with shelves"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Cascade TEK (Cascade Sciences)"
+        },
+        {
+          "label": "Model",
+          "value": "TVO-5"
+        },
+        {
+          "label": "Capacity",
+          "value": "4.5 cu ft (127.4 L)"
+        },
+        {
+          "label": "Max temp",
+          "value": "220°C"
+        },
+        {
+          "label": "Temp stability",
+          "value": "±0.25°C at 150°C"
+        },
+        {
+          "label": "Temp uniformity",
+          "value": "±6% of set point"
+        },
+        {
+          "label": "Vacuum range",
+          "value": "-3.0 to -29.9 inHg"
+        },
+        {
+          "label": "Controls",
+          "value": "Watlow ramp and soak controller, digital over temp protection"
+        },
+        {
+          "label": "Shelves",
+          "value": "3 adjustable aluminum shelves"
+        },
+        {
+          "label": "Electrical",
+          "value": "110 to 120V (TVO-5) or 220 to 240V (TVO-5-2)"
+        },
+        {
+          "label": "Certifications",
+          "value": "UL 61010-1, CSA 61010-1, EN 61010-1, CE"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "cascade-tvo-5-vacuum-oven"
+    },
+    {
+      "title": "MTA TAEevo Tech 251 Process Chiller",
+      "category": "Extraction",
+      "subcategory": "",
+      "type": "Process chiller",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/mta-taeevo-tech-251-chiller-1.jpg",
+        "/images/uploads/mta-taeevo-tech-251-chiller-2.jpg",
+        "/images/uploads/mta-taeevo-tech-251-chiller-3.jpg",
+        "/images/uploads/mta-taeevo-tech-251-chiller-4.jpg"
+      ],
+      "condition": "",
+      "location": "Anaheim, CA",
+      "manufacturer": "MTA S.p.A.",
+      "model": "TAEevo Tech 251",
+      "year": "2018",
+      "featured": false,
+      "tags": [
+        "Chiller",
+        "R410A",
+        "460V 3 Phase"
+      ],
+      "short": "MTA TAEevo Tech 251 process chiller, built in 2018. 460V 3 phase, R410A.",
+      "overview": "MTA TAEevo Tech 251 process chiller, built in 2018. The specs below are read off the nameplate shown in the photos. More details are on the way, so reach out with questions.",
+      "throughput": [],
+      "included": [],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "MTA S.p.A. (Italy)"
+        },
+        {
+          "label": "Model",
+          "value": "TAEevo Tech 251 (nameplate)"
+        },
+        {
+          "label": "Year built",
+          "value": "2018"
+        },
+        {
+          "label": "Electrical",
+          "value": "460V, 3 phase, 60 Hz"
+        },
+        {
+          "label": "Max current",
+          "value": "47 A"
+        },
+        {
+          "label": "Installed power",
+          "value": "33 kW"
+        },
+        {
+          "label": "Refrigerant",
+          "value": "R410A, 30.3 lb (13.75 kg)"
+        },
+        {
+          "label": "Process fluid",
+          "value": "Water, 87 psi (6 bar) max working pressure"
+        },
+        {
+          "label": "Ambient range",
+          "value": "23 to 109°F (-5 to 43°C)"
+        },
+        {
+          "label": "Protection rating",
+          "value": "IP54, Type 1"
+        },
+        {
+          "label": "Sound level",
+          "value": "71.3 dB(A)"
+        },
+        {
+          "label": "Weight",
+          "value": "1,519 lb (689 kg)"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "mta-taeevo-tech-251-chiller"
+    },
+    {
+      "title": "Kingreat BB30 Centrifuge",
+      "category": "Extraction",
+      "subcategory": "Ethanol",
+      "type": "Centrifuge",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/kingreat-bb30-centrifuge-1.jpg",
+        "/images/uploads/kingreat-bb30-centrifuge-2.jpg",
+        "/images/uploads/kingreat-bb30-centrifuge-3.jpg"
+      ],
+      "condition": "",
+      "location": "Anaheim, CA",
+      "manufacturer": "",
+      "model": "",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Centrifuge",
+        "Stainless"
+      ],
+      "short": "Stainless centrifuge with a clamp down lid, two sight glasses and tri clamp ports.",
+      "overview": "Stainless centrifuge with a clamp down lid, two sight glasses and tri clamp ports, on a stainless base. More details, specs and what's included are on the way, so reach out with questions.",
+      "throughput": [],
+      "included": [],
+      "specs": [
+        {
+          "label": "Nameplate",
+          "value": "C1D1 Labs LLC (Carson City, NV)"
+        },
+        {
+          "label": "Nameplate model",
+          "value": "CCE30"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "kingreat-bb30-centrifuge"
+    },
+    {
+      "title": "PermaCool Ethanol Cooling Skid",
+      "category": "Extraction",
+      "subcategory": "Ethanol",
+      "type": "Ethanol cooling skid",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/permacool-ethanol-cooling-skid-1.jpg",
+        "/images/uploads/permacool-ethanol-cooling-skid-2.jpg"
+      ],
+      "condition": "",
+      "location": "Anaheim, CA",
+      "manufacturer": "",
+      "model": "",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Ethanol",
+        "Cooling",
+        "Touchscreen"
+      ],
+      "short": "PermaCool ethanol cooling skid with a stainless tank and touchscreen control panel.",
+      "overview": "PermaCool ethanol cooling skid with a stainless tank and touchscreen control panel. Two skids are shown in the photos. More details and specs are on the way, so reach out with questions.",
+      "throughput": [],
+      "included": [],
+      "specs": [],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "permacool-ethanol-cooling-skid"
+    },
+    {
+      "title": "Exergy Stainless Coiled Tube in Tube Heat Exchanger",
+      "category": "Solvent Recovery",
+      "subcategory": "",
+      "type": "Coiled tube in tube heat exchanger",
+      "status": "Available",
+      "price": "",
+      "images": [
+        "/images/uploads/exergy-tube-in-tube-heat-exchanger-1.jpg",
+        "/images/uploads/exergy-tube-in-tube-heat-exchanger-2.jpg"
+      ],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Exergy, LLC",
+      "model": "",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Heat Exchanger",
+        "Tube in Tube",
+        "Stainless"
+      ],
+      "short": "Exergy stainless coiled tube in tube heat exchanger. Used a lot on hydrocarbon systems for condensing butane and propane on recovery, or for chilling a process line.",
+      "overview": "Exergy (Garden City, NY) builds compact stainless heat exchangers, and their coiled tube in tube units show up on a lot of hydrocarbon systems as recovery condensers. One fluid runs through the inner tube and the other runs through the outer tube around it.\n\nThis one is a 9 turn stainless coil with compression fittings on the inner tube and welded end blocks on the outer side. Ready to plumb in.",
+      "throughput": [],
+      "included": [
+        "Exergy tube in tube coil"
+      ],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Exergy, LLC"
+        },
+        {
+          "label": "Type",
+          "value": "Coiled tube in tube heat exchanger"
+        },
+        {
+          "label": "Material",
+          "value": "Stainless steel"
+        },
+        {
+          "label": "Coil",
+          "value": "9 turns"
+        },
+        {
+          "label": "Fittings",
+          "value": "Compression fittings on the inner tube, welded end blocks on the outer tube"
+        }
+      ],
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "exergy-tube-in-tube-heat-exchanger"
+    },
+    {
+      "title": "Chemtech KD6 Stainless Short Path Wiped Film Still",
+      "category": "Distillation",
+      "subcategory": "",
+      "type": "Short path wiped film distillation",
+      "status": "Coming Soon",
+      "price": "",
+      "images": [],
+      "condition": "Used — As Is, Where Is",
+      "location": "Anaheim, CA",
+      "manufacturer": "Chemtech Services, Inc.",
+      "model": "KD6",
+      "year": "",
+      "featured": false,
+      "tags": [
+        "Short Path",
+        "Wiped Film",
+        "Stainless"
+      ],
+      "short": "Chemtech KD6 stainless short path wiped film, arriving at our Anaheim shop this week. 0.06 m² evaporator rated around 3 L/hr. Good size for a small lab or a dedicated terp strip wiper. Taking inquiries now.",
+      "overview": "We've got a Chemtech KD6 coming into the shop this week. Chemtech Services out of Lockport, IL builds these, and the KD6 is their small stainless short path: 0.06 m² of 316 stainless evaporator, rated around 3 L/hr.\n\nIt's a true short path with the condenser inside the evaporator, so it pulls deep vacuum and runs easy on heat sensitive oil. It's a good fit for a lab getting into distillation, or as a second wiper next to a bigger unit so one runs the terp strip while the other does the main pass.\n\nFull specs, photos and what's included go up as soon as it lands. Reach out now and you'll be the first to hear.\n\nCommon questions\n\nHow much can a Chemtech KD6 run?\nChemtech rates the stainless KD6 at about 3 L/hr. Real numbers depend on your crude, your vacuum and whether you're on a terp strip or a main pass.\n\nIs the KD6 a good first distillation unit?\nYes. It's small enough for a lab getting started and it's built in stainless, so it holds up to daily production. A lot of shops also run one next to a bigger wiper so terp strip and main pass happen at the same time.\n\nNeed more throughput than a KD6?\nCheck out our Chemtech KD30. It's the 0.3 m² production unit and runs about 15 L/hr on a terp strip and 8 L/hr on a main pass.\n\nDo you ship?\nYes. Pick it up at our shop in Anaheim, CA, or we can crate it and set up freight anywhere in the US.",
+      "throughput": [
+        "About 3 L/hr (Chemtech rating)"
+      ],
+      "included": [],
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Chemtech Services, Inc. (Lockport, IL)"
         },
         {
           "label": "Model",
@@ -25,67 +859,20 @@
         },
         {
           "label": "Type",
-          "value": "Wiped Film Evaporator"
+          "value": "Short path wiped film distillation"
         },
         {
-          "label": "Terpene Strip",
-          "value": "1–2 L/hr"
+          "label": "Evaporator",
+          "value": "0.06 m², 316 stainless (Chemtech spec)"
         },
         {
-          "label": "First Pass",
-          "value": "1 L/hr"
-        },
-        {
-          "label": "Vacuum Pump",
-          "value": "Leybold Turbo"
-        },
-        {
-          "label": "Power",
-          "value": "230V 3-Phase"
-        },
-        {
-          "label": "Control Panel",
-          "value": "UL Listed — Apex Industrial"
-        },
-        {
-          "label": "Location",
-          "value": "Anaheim, CA"
+          "label": "Throughput",
+          "value": "About 3 L/hr (Chemtech rating)"
         }
       ],
-      "title": "Chemtech KD6 Wiped Film Evaporator",
-      "images": [
-        "https://usedextraction.com/images/kd6-1.jpg",
-        "https://usedextraction.com/images/kd6-2.jpg",
-        "https://usedextraction.com/images/kd6-3.jpg",
-        "https://usedextraction.com/images/kd6-4.jpg",
-        "https://usedextraction.com/images/kd6-5.jpg",
-        "https://usedextraction.com/images/kd6-6.jpg",
-        "https://usedextraction.com/images/kd6-7.jpg",
-        "https://usedextraction.com/images/kd6-8.jpg"
-      ],
-      "tags": [
-        "Short Path",
-        "Turnkey",
-        "Leybold Turbo",
-        "Julabo Baths",
-        "UL Listed",
-        "230V 3-Phase"
-      ],
-      "overview": "Complete production-ready short path distillation system built around the Chemtech KD6. This is a full turnkey setup — everything you need to run distillation from day one is included. The system has been properly maintained and is ready to go to work.",
-      "type": "Wiped Film Evaporator",
-      "condition": "Used — Tested & Running",
-      "short": "Complete production-ready short path distillation system — full turnkey setup, ready to run from day one.",
-      "included": [
-        "Leybold turbo pump for deep vacuum",
-        "Dewar style cold trap",
-        "Multiple Julabo heating baths and circulators covering evaporator, feed tank, condenser, residue, and cold trap zones",
-        "DART Controls speed controllers for feed, residue, and distillate pumps",
-        "Discharge pumps included",
-        "UL-listed Apex Industrial Automation control panel, 230V 3-phase, with vacuum display, emergency stop, and individual circuit breakers"
-      ],
-      "year": "",
-      "category": "Distillation",
-      "subcategory": ""
+      "inspection": "",
+      "logistics": "Located in Anaheim, CA. Pickup, or we can crate and ship.\n\nQuestions, more photos or a freight quote: sales@usedextraction.com",
+      "slug": "chemtech-kd6-wiped-film"
     },
     {
       "price": "$31,000",
@@ -327,16 +1114,91 @@
       "subcategory": ""
     },
     {
-      "subcategory": "",
-      "status": "Available",
-      "location": "Anaheim, CA",
-      "featured": false,
-      "images": [
-        "/images/uploads/img_7576.jpeg"
+      "price": "$67,000",
+      "model": "KD6",
+      "throughput": [
+        "Terpene strip: 1 to 2 L/hr",
+        "First pass cannabinoid distillation: 1 L/hr"
       ],
-      "title": "pinnacle",
-      "category": "Solvent Recovery",
-      "price": ""
+      "slug": "chemtech-kd6-wiped-film-sold",
+      "featured": false,
+      "manufacturer": "Chemtech",
+      "status": "Sold",
+      "logistics": "",
+      "inspection": "Sold. Shown as an example of past inventory.",
+      "location": "Anaheim, CA",
+      "specs": [
+        {
+          "label": "Manufacturer",
+          "value": "Chemtech"
+        },
+        {
+          "label": "Model",
+          "value": "KD6"
+        },
+        {
+          "label": "Type",
+          "value": "Wiped Film Evaporator"
+        },
+        {
+          "label": "Terpene Strip",
+          "value": "1–2 L/hr"
+        },
+        {
+          "label": "First Pass",
+          "value": "1 L/hr"
+        },
+        {
+          "label": "Vacuum Pump",
+          "value": "Leybold Turbo"
+        },
+        {
+          "label": "Power",
+          "value": "230V 3-Phase"
+        },
+        {
+          "label": "Control Panel",
+          "value": "UL Listed — Apex Industrial"
+        },
+        {
+          "label": "Location",
+          "value": "Anaheim, CA"
+        }
+      ],
+      "title": "Chemtech KD6 Wiped Film Evaporator",
+      "images": [
+        "https://usedextraction.com/images/kd6-1.jpg",
+        "https://usedextraction.com/images/kd6-2.jpg",
+        "https://usedextraction.com/images/kd6-3.jpg",
+        "https://usedextraction.com/images/kd6-4.jpg",
+        "https://usedextraction.com/images/kd6-5.jpg",
+        "https://usedextraction.com/images/kd6-6.jpg",
+        "https://usedextraction.com/images/kd6-7.jpg",
+        "https://usedextraction.com/images/kd6-8.jpg"
+      ],
+      "tags": [
+        "Short Path",
+        "Turnkey",
+        "Leybold Turbo",
+        "Julabo Baths",
+        "UL Listed",
+        "230V 3-Phase"
+      ],
+      "overview": "Complete production-ready short path distillation system built around the Chemtech KD6. This is a full turnkey setup — everything you need to run distillation from day one is included. The system has been properly maintained and is ready to go to work.",
+      "type": "Wiped Film Evaporator",
+      "condition": "Used — Tested & Running",
+      "short": "Complete production-ready short path distillation system — full turnkey setup, ready to run from day one.",
+      "included": [
+        "Leybold turbo pump for deep vacuum",
+        "Dewar style cold trap",
+        "Multiple Julabo heating baths and circulators covering evaporator, feed tank, condenser, residue, and cold trap zones",
+        "DART Controls speed controllers for feed, residue, and distillate pumps",
+        "Discharge pumps included",
+        "UL-listed Apex Industrial Automation control panel, 230V 3-phase, with vacuum display, emergency stop, and individual circuit breakers"
+      ],
+      "year": "",
+      "category": "Distillation",
+      "subcategory": ""
     }
   ]
 }
