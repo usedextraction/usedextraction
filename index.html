@@ -198,6 +198,27 @@
   .eqback:hover{color:var(--accent)}
   @media(max-width:860px){.eqtiles{grid-template-columns:1fr 1fr}}
   @media(max-width:560px){.eqtiles{grid-template-columns:1fr}}
+  /* running photo strip — shown just above the footer on the home page and the Equipment pages (photos listed in gallery.json) */
+  .mediabar{position:relative;z-index:2;background:var(--surface);border-top:1px solid var(--border-soft);padding:34px 0 40px;overflow:hidden;--mbh:240px}
+  .mediabar[hidden]{display:none}
+  .mediabar:not([hidden])+footer{margin-top:0}
+  .mb-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px}
+  .mb-head h2{font-size:22px;font-weight:700;margin-top:6px}
+  .mb-toggle{flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--text-soft);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.15s}
+  .mb-toggle:hover{border-color:var(--accent);color:var(--accent)}
+  .mb-toggle .i-play{display:none}
+  .mb-toggle[aria-pressed="true"] .i-play{display:block}
+  .mb-toggle[aria-pressed="true"] .i-pause{display:none}
+  .mb-view{overflow:hidden;touch-action:pan-y;overscroll-behavior-x:contain;cursor:grab;-webkit-user-select:none;user-select:none}
+  .mb-view.dragging{cursor:grabbing}
+  .mb-view:focus{outline:none}
+  .mb-view:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .mb-track{display:flex;width:max-content}
+  .mb-item{flex:0 0 auto;height:var(--mbh);width:calc(var(--mbh)*var(--r,1.3333));margin-right:12px;border-radius:12px;overflow:hidden;background:var(--surface-2)}
+  .mb-item img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s;pointer-events:none}
+  .mb-item img.on{opacity:1}
+  @media(max-width:900px){.mediabar{--mbh:200px}}
+  @media(max-width:560px){.mediabar{--mbh:168px;padding:26px 0 30px}.mb-head{margin-bottom:16px}.mb-head h2{font-size:19px}.mb-item{margin-right:9px;border-radius:10px}}
 </style>
 </head>
 <body>
@@ -219,6 +240,17 @@
 </header>
 
 <main id="app"><div class="wrap"><section><p style="color:var(--text-soft)">Loading inventory…</p></section></div></main>
+
+<section class="mediabar" id="mediabar" hidden aria-labelledby="mbTitle">
+  <div class="wrap mb-head">
+    <div><span class="eyebrow">Gallery</span><h2 id="mbTitle">Systems and equipment we work with</h2></div>
+    <button type="button" class="mb-toggle" id="mbToggle" aria-pressed="false" aria-label="Pause the moving photos" title="Pause">
+      <svg class="i-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="5" y="4" width="5" height="16" rx="1.2"/><rect x="14" y="4" width="5" height="16" rx="1.2"/></svg>
+      <svg class="i-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>
+    </button>
+  </div>
+  <div class="mb-view" id="mbView" tabindex="0" role="group" aria-label="Photo strip. Use the left and right arrow keys to move through it."><div class="mb-track" id="mbTrack"></div></div>
+</section>
 
 <footer>
   <div class="wrap">
@@ -457,17 +489,19 @@ function router(){
   var h=location.hash.slice(1)||'/';
   var path=h.split('?')[0];
   var params=parseParams();
-  if(path==='/'||path===''){ app.innerHTML=viewHome(); }
-  else if(path==='/equipment'){ app.innerHTML=viewEquipment(params); var s=document.getElementById('search'); if(s){ s.addEventListener('input',function(){ window._q=this.value; var car=this.selectionStart; app.innerHTML=viewEquipment(params); var s2=document.getElementById('search'); if(s2){s2.focus(); s2.setSelectionRange(car,car);} }); } }
+  var showBar=false;   /* the photo strip sits above the footer on the home page and the Equipment pages */
+  if(path==='/'||path===''){ app.innerHTML=viewHome(); showBar=true; }
+  else if(path==='/equipment'){ showBar=true; app.innerHTML=viewEquipment(params); var s=document.getElementById('search'); if(s){ s.addEventListener('input',function(){ window._q=this.value; var car=this.selectionStart; app.innerHTML=viewEquipment(params); var s2=document.getElementById('search'); if(s2){s2.focus(); s2.setSelectionRange(car,car);} }); } }
   else if(path.indexOf('/equipment/')===0){ app.innerHTML=viewDetail(path.slice('/equipment/'.length)); }
   else if(path==='/sell'){ app.innerHTML=viewSell(); }
   else if(path==='/consulting'){ app.innerHTML=viewConsulting(); }
   else if(path==='/contact'){ app.innerHTML=contactHTML(params.item||null); }
   else if(path==='/why'){ app.innerHTML='<div class="wrap"><div class="crumb" style="margin-top:30px"><a href="#/">Home</a> <span>›</span> Why Us</div></div>'+whyHTML()+contactHTML(null); }
-  else { app.innerHTML=viewHome(); }
+  else { app.innerHTML=viewHome(); showBar=true; }
   var navlinks=document.querySelectorAll('[data-nav]');
   for(var n=0;n<navlinks.length;n++){ var nm=navlinks[n].getAttribute('data-nav'); navlinks[n].classList.toggle('active', ('/'+nm)===path || (path.indexOf('/equipment')===0 && nm==='equipment')); }
   updateTankBG(path, params);
+  updateMediaBar(showBar);
   window.scrollTo(0,0);
 }
 function eqM(geo,mat){ return new THREE.Mesh(geo,mat); }
@@ -595,6 +629,114 @@ var EQUIP3D=(function(){
   } };
 })();
 function updateTankBG(path,params){ try{ EQUIP3D.update(path,params); }catch(e){} }
+
+/* ---- running photo strip above the footer (home page and Equipment pages). The photos are listed in gallery.json ---- */
+var MEDIABAR=(function(){
+  var bar=document.getElementById('mediabar'),view=document.getElementById('mbView'),track=document.getElementById('mbTrack'),btn=document.getElementById('mbToggle');
+  if(!bar||!view||!track) return { update:function(){} };
+  var want=false,asked=false,built=false;
+  var n=0,copies=0,sets=[],loadFrom=0,loading=0,nearView=false,inView=true;
+  var pos=0,period=0,last=0,raf=0,hover=false,drag=null,held=false,holdT=0;
+  var paused=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function speed(){ return window.innerWidth<=560?26:36; }   /* pixels per second */
+  function moving(){ return want&&built&&inView&&period>0&&!paused&&!hover&&!drag&&!held; }
+  function apply(){
+    if(period>0){ pos%=period; if(pos<0) pos+=period; }
+    track.style.transform='translate3d('+(moving()?-pos:-Math.round(pos))+'px,0,0)';
+  }
+  function frame(t){
+    raf=0;
+    if(!moving()){ last=0; apply(); return; }
+    if(last) pos+=speed()*Math.min(0.25,(t-last)/1000);
+    last=t; apply();
+    raf=requestAnimationFrame(frame);
+  }
+  function kick(){ if(!moving()){ apply(); return; } if(!raf) raf=requestAnimationFrame(frame); }
+  function hold(ms){ held=true; clearTimeout(holdT); holdT=setTimeout(function(){ held=false; kick(); },ms); }
+  function measure(){ if(!built) return; var w=track.getBoundingClientRect().width; period=w>0?w/copies:0; kick(); }
+
+  /* photos load a few at a time, in the order they scroll into view, once the strip is near the screen */
+  function pump(){ if(!built||!nearView) return; while(loading<4&&loadFrom<n){ loadOne(sets[loadFrom++]); } }
+  function loadOne(s){
+    var first=s.els[0],k;
+    loading++;
+    first.onload=function(){ first.onload=first.onerror=null; for(k=0;k<s.els.length;k++){ if(k) s.els[k].src=s.src; s.els[k].className='on'; } loading--; pump(); };
+    first.onerror=function(){ first.onload=first.onerror=null; for(k=0;k<s.els.length;k++){ s.els[k].parentNode.style.display='none'; } loading--; measure(); pump(); };
+    first.src=s.src;
+  }
+  function tile(it,dup){
+    return '<div class="mb-item" style="--r:'+(it.w/it.h).toFixed(4)+'"'+(dup?' aria-hidden="true"':'')+'><img alt="'+(dup?'':esc(it.alt||''))+'" width="'+(+it.w)+'" height="'+(+it.h)+'" draggable="false" decoding="async"></div>';
+  }
+  function build(items){
+    var i,c,html='',setW=0;
+    n=items.length;
+    /* enough copies of the set that the loop never shows a gap, even on a very wide screen */
+    for(i=0;i<n;i++) setW+=168*items[i].w/items[i].h+9;
+    copies=Math.min(40,Math.max(2,Math.ceil(Math.max(window.innerWidth||0,screen.width||0,screen.height||0,1280)/setW)+1));
+    for(c=0;c<copies;c++){ for(i=0;i<n;i++) html+=tile(items[i],c>0); }
+    track.innerHTML=html;
+    var imgs=track.querySelectorAll('img');
+    for(i=0;i<n;i++){ sets[i]={src:items[i].image,els:[]}; for(c=0;c<copies;c++) sets[i].els.push(imgs[c*n+i]); }
+    built=true;
+  }
+  function show(){ bar.hidden=!(want&&built); if(want&&built){ measure(); pump(); } }
+  function load(){
+    asked=true;
+    fetch('gallery.json').then(function(r){ if(!r.ok) throw new Error('gallery'); return r.json(); }).then(function(d){
+      var items=arr(d&&d.items).filter(function(x){ return x&&typeof x.image==='string'&&x.image&&x.w>0&&x.h>0; });
+      if(!items.length) return;
+      build(items); show();
+    }).catch(function(){});
+  }
+
+  if('IntersectionObserver' in window){
+    inView=false;
+    new IntersectionObserver(function(es){ inView=es[es.length-1].isIntersecting; kick(); }).observe(bar);
+    new IntersectionObserver(function(es){ if(es[es.length-1].isIntersecting){ nearView=true; pump(); } },{rootMargin:'700px 0px'}).observe(bar);
+  } else { nearView=true; }
+  if('ResizeObserver' in window) new ResizeObserver(measure).observe(track);
+  window.addEventListener('resize',measure);
+
+  /* a mouse resting on the strip pauses it; press and drag (or swipe on a phone) moves it by hand */
+  view.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse'){ hover=true; kick(); } });
+  view.addEventListener('pointerleave',function(e){ if(e.pointerType==='mouse'){ hover=false; kick(); } });
+  view.addEventListener('pointerdown',function(e){
+    if(e.pointerType==='mouse'&&e.button!==0) return;
+    drag={id:e.pointerId,x:e.clientX,pos:pos,moved:false};
+    try{ view.setPointerCapture(e.pointerId); }catch(_){}
+    kick();
+  });
+  view.addEventListener('pointermove',function(e){
+    if(!drag||e.pointerId!==drag.id) return;
+    var dx=e.clientX-drag.x;
+    if(!drag.moved){ if(Math.abs(dx)<5) return; drag.moved=true; view.classList.add('dragging'); }
+    pos=drag.pos-dx; apply();
+  });
+  function drop(e){
+    if(!drag||(e&&e.pointerId!==drag.id)) return;
+    var touch=!!(e&&e.pointerType&&e.pointerType!=='mouse');
+    drag=null; view.classList.remove('dragging');
+    if(touch) hold(1400); else kick();
+  }
+  view.addEventListener('pointerup',drop);
+  view.addEventListener('pointercancel',drop);
+  view.addEventListener('lostpointercapture',drop);
+  view.addEventListener('wheel',function(e){
+    if(!period||Math.abs(e.deltaX)<=Math.abs(e.deltaY)) return;
+    e.preventDefault(); pos+=e.deltaX; apply(); hold(900);
+  },{passive:false});
+  view.addEventListener('keydown',function(e){
+    if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight') return;
+    e.preventDefault(); pos+=(e.key==='ArrowRight'?1:-1)*Math.min(360,view.clientWidth*0.7); apply(); hold(2500);
+  });
+  function syncBtn(){ if(!btn) return; btn.setAttribute('aria-pressed',paused?'true':'false'); btn.title=paused?'Play':'Pause'; }
+  if(btn) btn.addEventListener('click',function(){ paused=!paused; syncBtn(); kick(); });
+  syncBtn();
+
+  return { update:function(on){ want=!!on; if(want&&!asked) load(); show(); } };
+})();
+function updateMediaBar(on){ try{ MEDIABAR.update(on); }catch(e){} }
 window.addEventListener('hashchange',router);
 
 fetch('listings.json?cb='+Date.now()).then(function(r){return r.json();}).then(function(data){
