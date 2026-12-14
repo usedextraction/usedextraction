@@ -3,8 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- seo:start  (build/build.mjs rewrites everything down to seo:end for each listing's own page) -->
 <title>Used Extraction Co. — Used Extraction, Distillation &amp; Processing Equipment | Anaheim, CA</title>
 <meta name="description" content="Inspected, documented, freight-ready used extraction, distillation, solvent recovery, and post-processing equipment. Browse inventory and request a quote. Anaheim, CA.">
+<link rel="canonical" href="https://usedextraction.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Used Extraction Co.">
+<meta property="og:title" content="Used Extraction Co. — Used Extraction, Distillation &amp; Processing Equipment">
+<meta property="og:description" content="Inspected, documented, freight-ready used extraction, distillation, solvent recovery, and post-processing equipment. Anaheim, CA.">
+<meta property="og:url" content="https://usedextraction.com/">
+<meta property="og:image" content="https://usedextraction.com/icon-512.png">
+<meta name="twitter:card" content="summary">
+<!-- seo:end -->
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -181,6 +195,7 @@
     background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.86) 26%,rgba(255,255,255,.4) 58%,rgba(255,255,255,.6) 100%),
     linear-gradient(180deg,rgba(255,255,255,.66) 0%,rgba(255,255,255,0) 20%,rgba(255,255,255,0) 80%,rgba(255,255,255,.82) 100%)}
   #app{position:relative;z-index:2}
+  .rt-wait #app{visibility:hidden}  /* a # page was asked for: keep the ready-made home content out of sight until the right view is drawn */
   footer{position:relative;z-index:2}
   .eqtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-bottom:60px}
   .eqtile{position:relative;height:250px;border:1px solid var(--border);border-radius:18px;overflow:hidden;cursor:pointer;display:block;background:radial-gradient(120% 100% at 50% 0%,rgba(246,248,246,.72),rgba(238,241,238,.66) 78%);backdrop-filter:blur(2px);transition:transform .18s,box-shadow .18s,border-color .18s}
@@ -227,18 +242,19 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#/"><span class="mark"><svg width="34" height="34" viewBox="0 0 100 100"><rect x="7" y="7" width="86" height="86" rx="21" fill="#ffffff" stroke="#1c2421" stroke-width="5"/><path d="M22 27 L22 64 C22 80 64 80 64 64 L64 30 L50 40 L50 58 C50 68 36 68 36 58 L36 27 Z" fill="#1c2421"/><rect x="64" y="28" width="24" height="9" fill="#2e6b54"/><rect x="64" y="45" width="24" height="9" fill="#2e6b54"/><path d="M71 62 L88 62 L88 71 L67 71 Z" fill="#2e6b54"/></svg></span><span class="word">USED<b>EXTRACTION</b></span></a>
+    <a class="brand" href="/#/"><span class="mark"><svg width="34" height="34" viewBox="0 0 100 100"><rect x="7" y="7" width="86" height="86" rx="21" fill="#ffffff" stroke="#1c2421" stroke-width="5"/><path d="M22 27 L22 64 C22 80 64 80 64 64 L64 30 L50 40 L50 58 C50 68 36 68 36 58 L36 27 Z" fill="#1c2421"/><rect x="64" y="28" width="24" height="9" fill="#2e6b54"/><rect x="64" y="45" width="24" height="9" fill="#2e6b54"/><path d="M71 62 L88 62 L88 71 L67 71 Z" fill="#2e6b54"/></svg></span><span class="word">USED<b>EXTRACTION</b></span></a>
     <nav class="navlinks">
-      <a href="#/equipment" data-nav="equipment">Equipment</a>
-      <a href="#/consulting" data-nav="consulting">Consulting</a>
-      <a href="#/why" data-nav="why">Why Us</a>
-      <a href="#/contact" data-nav="contact">Contact</a>
-      <a href="#/sell" data-nav="sell">Sell</a>
+      <a href="/#/equipment" data-nav="equipment">Equipment</a>
+      <a href="/#/consulting" data-nav="consulting">Consulting</a>
+      <a href="/#/why" data-nav="why">Why Us</a>
+      <a href="/#/contact" data-nav="contact">Contact</a>
+      <a href="/#/sell" data-nav="sell">Sell</a>
     </nav>
-    <div class="nav-cta"><span class="nav-phone">(###) ###-####</span><a class="btn btn-primary btn-sm" href="#/contact">Request a Quote</a></div>
+    <div class="nav-cta"><span class="nav-phone">(###) ###-####</span><a class="btn btn-primary btn-sm" href="/#/contact">Request a Quote</a></div>
   </div>
 </header>
 
+<script>if(location.hash.length>2&&/^\/(index\.html)?$/.test(location.pathname))document.documentElement.className+=' rt-wait';</script>
 <main id="app"><div class="wrap"><section><p style="color:var(--text-soft)">Loading inventory…</p></section></div></main>
 
 <section class="mediabar" id="mediabar" hidden aria-labelledby="mbTitle">
@@ -256,23 +272,43 @@
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <a class="brand" href="#/"><span class="mark"><svg width="34" height="34" viewBox="0 0 100 100"><rect x="7" y="7" width="86" height="86" rx="21" fill="#ffffff" stroke="#1c2421" stroke-width="5"/><path d="M22 27 L22 64 C22 80 64 80 64 64 L64 30 L50 40 L50 58 C50 68 36 68 36 58 L36 27 Z" fill="#1c2421"/><rect x="64" y="28" width="24" height="9" fill="#2e6b54"/><rect x="64" y="45" width="24" height="9" fill="#2e6b54"/><path d="M71 62 L88 62 L88 71 L67 71 Z" fill="#2e6b54"/></svg></span><span class="word">USED<b>EXTRACTION</b></span></a>
+        <a class="brand" href="/#/"><span class="mark"><svg width="34" height="34" viewBox="0 0 100 100"><rect x="7" y="7" width="86" height="86" rx="21" fill="#ffffff" stroke="#1c2421" stroke-width="5"/><path d="M22 27 L22 64 C22 80 64 80 64 64 L64 30 L50 40 L50 58 C50 68 36 68 36 58 L36 27 Z" fill="#1c2421"/><rect x="64" y="28" width="24" height="9" fill="#2e6b54"/><rect x="64" y="45" width="24" height="9" fill="#2e6b54"/><path d="M71 62 L88 62 L88 71 L67 71 Z" fill="#2e6b54"/></svg></span><span class="word">USED<b>EXTRACTION</b></span></a>
         <p style="margin-top:12px">Inspected, documented, and freight-ready used extraction, distillation, and processing equipment. Anaheim, California.</p>
       </div>
       <div><h4>Equipment</h4><ul><li onclick="goCat('Extraction')">Extraction</li><li onclick="goCat('Distillation')">Distillation</li><li onclick="goCat('Solvent Recovery')">Solvent Recovery</li><li onclick="goCat('Post Processing')">Post Processing</li></ul></div>
-      <div><h4>Company</h4><ul><li onclick="location.hash='#/consulting'">Consulting</li><li onclick="location.hash='#/sell'">Sell Your Equipment</li><li onclick="location.hash='#/contact'">Contact</li><li onclick="location.href='/admin/'">Manage Listings</li></ul></div>
+      <div><h4>Company</h4><ul><li onclick="go('/consulting')">Consulting</li><li onclick="go('/sell')">Sell Your Equipment</li><li onclick="go('/contact')">Contact</li><li onclick="location.href='/admin/'">Manage Listings</li></ul></div>
     </div>
     <div class="foot-bottom"><span>© 2026 Used Extraction Co. All rights reserved.</span><span>Anaheim, CA · (###) ###-####</span></div>
   </div>
 </footer>
 
-<script>
+<script id="app-js">
 var CATS=["Extraction","Distillation","Solvent Recovery","Post Processing"];
 var SUBCATS={"Extraction":["Ethanol","Hydrocarbon"]};
 var LISTINGS=[]; var LOADED=false;
 
 var WEB3KEY="c2f72d91-e1c0-4787-bb4e-e5425dd65dc6";
-var THANKS=location.origin+location.pathname.replace(/[^/]*$/,"")+"thanks.html";
+var SITE="https://usedextraction.com";
+var THANKS=location.origin+"/thanks.html";
+
+/* Every listing has its own real address, /equipment/<name>/, so it can be found and shared on its own.
+   Those pages are written by build/build.mjs each time the site is published. Everything else is one page with # addresses. */
+function listingPath(slug){return '/equipment/'+encodeURIComponent(slug)+'/';}
+function pathSlug(){var m=/^\/equipment\/([^\/]+)\/?$/.exec(location.pathname); if(!m) return null; try{return decodeURIComponent(m[1]);}catch(e){return m[1];}}
+function onRoot(){var p=location.pathname; return p==='/'||p===''||p==='/index.html';}
+function slugify(s){return String(s||'item').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')||'item';}
+function imgSrc(s){s=String(s||''); return (!s||/^(https?:)?\/\//.test(s)||s.charAt(0)==='/'||s.indexOf('data:')===0)?s:'/'+s;}
+function hashOf(s){var h=5381,i=s.length; while(i) h=(h*33)^s.charCodeAt(--i); return (h>>>0).toString(36);}
+/* Takes the raw listings file and gets it ready: drops hidden machines, gives every machine a unique address. */
+function setListings(data){
+  var seen={};
+  LISTINGS=((data&&data.items)?data.items:[]).filter(function(l){return l&&(l.status||'').toLowerCase()!=='hidden';});
+  LISTINGS.forEach(function(l){
+    var base=slugify(l.slug||l.title),s=base,n=2; while(seen['$'+s]){ s=base+'-'+(n++); } seen['$'+s]=1; l.slug=s;
+    l.tags=arr(l.tags); l.throughput=arr(l.throughput); l.included=arr(l.included); l.specs=arr(l.specs); l.images=arr(l.images).map(imgSrc);
+  });
+  return LISTINGS;
+}
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function bySlug(s){for(var i=0;i<LISTINGS.length;i++){if(LISTINGS[i].slug===s)return LISTINGS[i];}return null;}
@@ -280,18 +316,19 @@ function arr(v){return Array.isArray(v)?v:(v?[v]:[]);}
 function hasPrice(l){return l.price && l.price.toLowerCase().indexOf('request')<0 && l.price.toLowerCase().indexOf('quote')<0;}
 function statusBadge(st){var k=(st||'Available').toLowerCase();var cls=k==='sold'?'b-sold':(k==='pending'?'b-pending':'b-available');return '<span class="badge '+cls+'"><span class="dot"></span>'+esc(st||'Available')+'</span>';}
 function machIcon(sz){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 2v6l-3 4v10h18V12l-3-4V2M6 8h12"/><circle cx="12" cy="14" r="2"/></svg>';}
-function slot(src,big,label){
+function slot(src,big,label,alt){
   return '<div class="ph" style="position:absolute;inset:0">'+machIcon(big?64:40)+(label?'<span class="lbl">'+esc(label)+'</span>':'')+'</div>'+
-    (src?'<img src="'+esc(src)+'" alt="" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1" onerror="this.remove()">':'');
+    (src?'<img src="'+esc(imgSrc(src))+'" alt="'+esc(alt||'')+'"'+(big?'':' loading="lazy"')+' style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1" onerror="this.remove()">':'');
 }
-function go(h){location.hash=h;}
-function goCat(c){location.hash='#/equipment?cat='+encodeURIComponent(c);}
+/* go('/contact') opens a # page. From a listing's own page that means going back to the main page first. */
+function go(route){ if(onRoot()) location.hash='#'+route; else location.href='/#'+route; }
+function goCat(c){go('/equipment?cat='+encodeURIComponent(c));}
 
 function cardHTML(l){
   var specs=arr(l.specs).slice(0,3).map(function(s){return '<li>'+esc(s.label)+': '+esc(s.value)+'</li>';}).join('');
   var price=hasPrice(l)?'<span class="price">'+esc(l.price)+'</span>':'<span class="price quote">Request Quote</span>';
-  return '<a class="card" href="#/equipment/'+esc(l.slug)+'">'+
-    '<div class="ph">'+slot(arr(l.images)[0])+'<span class="st">'+statusBadge(l.status)+'</span></div>'+
+  return '<a class="card" href="'+listingPath(l.slug)+'">'+
+    '<div class="ph">'+slot(arr(l.images)[0],false,'',l.title)+'<span class="st">'+statusBadge(l.status)+'</span></div>'+
     '<div class="body"><span class="cat-tag">'+esc(l.category)+(l.subcategory?' · '+esc(l.subcategory):'')+'</span>'+
     '<h3>'+esc(l.title)+'</h3>'+
     '<div class="meta">'+(l.condition?'<span>'+esc(l.condition)+'</span>':'')+(l.location?'<span>'+esc(l.location)+'</span>':'')+'</div>'+
@@ -311,13 +348,13 @@ function viewHome(){
       '<span class="eyebrow">Anaheim, CA · Nationwide Freight</span>'+
       '<h1>Used extraction equipment, inspected and ready to ship.</h1>'+
       '<p class="sub">Extraction, distillation, solvent recovery, and post-processing gear from trusted brands — tested, documented, and fairly priced.</p>'+
-      '<div class="hero-cta"><a class="btn btn-primary" href="#/equipment">Browse Inventory</a><a class="btn btn-outline" href="#/sell">Sell Equipment</a></div>'+
+      '<div class="hero-cta"><a class="btn btn-primary" href="/#/equipment">Browse Inventory</a><a class="btn btn-outline" href="/#/sell">Sell Equipment</a></div>'+
       '<div class="hero-stats"><div><div class="n">200+</div><div class="l">Systems sold</div></div><div><div class="n">48hr</div><div class="l">Quote turnaround</div></div><div><div class="n">100%</div><div class="l">Inspected &amp; tested</div></div></div>'+
     '</div>'+
-    (feat?'<a class="hero-visual" href="#/equipment/'+esc(feat.slug)+'">'+slot(arr(feat.images)[0],true)+'<div class="ovl">'+statusBadge(feat.status)+esc(feat.title)+'</div></a>':'<div class="hero-visual">'+slot(null,true)+'</div>')+
+    (feat?'<a class="hero-visual" href="'+listingPath(feat.slug)+'">'+slot(arr(feat.images)[0],true,'',feat.title)+'<div class="ovl">'+statusBadge(feat.status)+esc(feat.title)+'</div></a>':'<div class="hero-visual">'+slot(null,true)+'</div>')+
   '</div></div>'+
   '<section><div class="wrap">'+
-    '<div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;max-width:100%"><div><span class="eyebrow">Available now</span><h2 style="margin-top:8px">Featured inventory</h2></div><a class="btn btn-outline btn-sm" href="#/equipment">View all →</a></div>'+
+    '<div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;max-width:100%"><div><span class="eyebrow">Available now</span><h2 style="margin-top:8px">Featured inventory</h2></div><a class="btn btn-outline btn-sm" href="/#/equipment">View all →</a></div>'+
     '<div class="grid">'+(top3.length?top3.map(cardHTML).join(''):'<div style="grid-column:1/-1;color:var(--text-soft)">No listings yet. Add equipment in the admin.</div>')+'</div>'+
   '</div></section>'+
   '<section style="padding-top:0"><div class="wrap">'+
@@ -339,12 +376,12 @@ function tilesHTML(){
   ];
   var tiles=defs.map(function(d){
     var n=LISTINGS.filter(d[4]).length;
-    return '<a class="eqtile" href="#/equipment?'+d[3]+'"><canvas data-model="'+d[0]+'"></canvas><div class="eqscrim"></div>'+
+    return '<a class="eqtile" href="/#/equipment?'+d[3]+'"><canvas data-model="'+d[0]+'"></canvas><div class="eqscrim"></div>'+
       '<span class="eqcnt">'+n+' item'+(n===1?'':'s')+'</span>'+
       '<div class="eqlab"><h3>'+d[1]+'</h3><p>'+d[2]+'</p></div><div class="eqarw">View '+d[1]+' →</div></a>';
   }).join('');
   return '<div class="wrap"><section style="padding-top:40px">'+
-    '<div class="crumb"><a href="#/">Home</a> <span>›</span> Equipment</div>'+
+    '<div class="crumb"><a href="/#/">Home</a> <span>›</span> Equipment</div>'+
     '<div class="head" style="max-width:100%;margin-bottom:24px"><span class="eyebrow">Inventory</span><h2 style="margin-top:8px">Browse by equipment type</h2><p style="color:var(--text-soft);margin-top:8px">Pick a category to see everything in that line — each tile is live equipment, not a stock photo.</p></div>'+
     '<div class="eqtiles">'+tiles+'</div>'+
   '</section></div>';
@@ -361,8 +398,8 @@ function viewEquipment(params){
   });
   var title=activeSub||(activeCat==='All'?'All':activeCat);
   return '<div class="wrap"><section style="padding-top:36px">'+
-    '<div class="crumb"><a href="#/">Home</a> <span>›</span> <a href="#/equipment">Equipment</a> <span>›</span> '+esc(title)+'</div>'+
-    '<a href="#/equipment" class="eqback"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All categories</a>'+
+    '<div class="crumb"><a href="/#/">Home</a> <span>›</span> <a href="/#/equipment">Equipment</a> <span>›</span> '+esc(title)+'</div>'+
+    '<a href="/#/equipment" class="eqback"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> All categories</a>'+
     '<div class="head" style="max-width:100%;margin:8px 0 20px"><span class="eyebrow">Inventory</span><h2 style="margin-top:8px">'+esc(title)+' equipment</h2></div>'+
     '<div class="filterbar"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">'+
       '<div class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input id="search" placeholder="Search by name, spec, or keyword…" value="'+esc(window._q||'')+'"></div>'+
@@ -373,10 +410,10 @@ function viewEquipment(params){
 }
 
 function viewDetail(slug){
-  var l=bySlug(slug); if(!l) return '<div class="wrap"><section><p style="color:var(--text-soft)">Listing not found. <a href="#/equipment" style="color:var(--accent)">Back to inventory</a></p></section></div>';
-  var imgs=arr(l.images); window._gal=imgs;
+  var l=bySlug(slug); if(!l) return '<div class="wrap"><section><p style="color:var(--text-soft)">Listing not found. <a href="/#/equipment" style="color:var(--accent)">Back to inventory</a></p></section></div>';
+  var imgs=arr(l.images); window._gal=imgs; window._galTitle=l.title;
   var thumbs='';
-  if(imgs.length>1){ for(var i=0;i<imgs.length;i++){ thumbs+='<div class="t'+(i===0?' active':'')+'" data-i="'+i+'" onclick="setMain('+i+')">'+slot(imgs[i])+'</div>'; } }
+  if(imgs.length>1){ for(var i=0;i<imgs.length;i++){ thumbs+='<div class="t'+(i===0?' active':'')+'" data-i="'+i+'" onclick="setMain('+i+')">'+slot(imgs[i],false,'',photoAlt(l.title,i,imgs.length))+'</div>'; } }
   var price=hasPrice(l)?'<div class="dt-price">'+esc(l.price)+'</div>':'<div class="dt-price quote">Request Quote</div>';
   var metaRows=[];
   if(l.manufacturer) metaRows.push(['Manufacturer',l.manufacturer]);
@@ -395,13 +432,13 @@ function viewDetail(slug){
   var rel=LISTINGS.filter(function(x){return x.category===l.category && x.slug!==l.slug;}).slice(0,3);
   var related=rel.length?'<div class="related"><h3>Related equipment</h3><div class="grid">'+rel.map(cardHTML).join('')+'</div></div>':'';
   return '<div class="wrap"><section style="padding-top:34px">'+
-    '<div class="crumb"><a href="#/">Home</a> <span>›</span> <a href="#/equipment">Equipment</a> <span>›</span> <a href="#/equipment?cat='+encodeURIComponent(l.category)+'">'+esc(l.category)+'</a> <span>›</span> '+esc(l.title)+'</div>'+
+    '<div class="crumb"><a href="/#/">Home</a> <span>›</span> <a href="/#/equipment">Equipment</a> <span>›</span> <a href="/#/equipment?cat='+encodeURIComponent(l.category)+'">'+esc(l.category)+'</a> <span>›</span> '+esc(l.title)+'</div>'+
     '<div class="detail">'+
-      '<div class="gallery"><div class="main" id="mainImg">'+slot(imgs[0],true)+'</div>'+(thumbs?'<div class="thumbs">'+thumbs+'</div>':'')+'</div>'+
+      '<div class="gallery"><div class="main" id="mainImg">'+slot(imgs[0],true,'',photoAlt(l.title,0,imgs.length))+'</div>'+(thumbs?'<div class="thumbs">'+thumbs+'</div>':'')+'</div>'+
       '<div class="dt-head">'+statusBadge(l.status)+'<h1 style="margin-top:12px">'+esc(l.title)+'</h1><div class="dt-sub">'+esc(l.category)+(l.type?' — '+esc(l.type):'')+'</div>'+
         price+'<div class="dt-meta">'+meta+'</div>'+
-        '<div class="dt-cta"><a class="btn btn-primary" href="#/contact?item='+esc(l.slug)+'">Request a Quote</a><a class="btn btn-outline" href="#/contact?item='+esc(l.slug)+'">Ask a Technical Question</a></div>'+
-        '<div style="margin-top:14px;font-size:13.5px;color:var(--text-soft)">Need it installed or dialed in? <a href="#/consulting" style="color:var(--accent);font-weight:600">Talk to an expert →</a></div>'+
+        '<div class="dt-cta"><a class="btn btn-primary" href="/#/contact?item='+esc(l.slug)+'">Request a Quote</a><a class="btn btn-outline" href="/#/contact?item='+esc(l.slug)+'">Ask a Technical Question</a></div>'+
+        '<div style="margin-top:14px;font-size:13.5px;color:var(--text-soft)">Need it installed or dialed in? <a href="/#/consulting" style="color:var(--accent);font-weight:600">Talk to an expert →</a></div>'+
         tags+
       '</div>'+
     '</div>'+
@@ -413,12 +450,12 @@ function viewConsulting(){
   var svcs=[["Finish your build","Bought a system and need it installed, plumbed, wired, and commissioned? We get used equipment running and validated on your floor.",'<path d="M6 2v6l-3 4v10h18V12l-3-4V2"/><path d="M6 8h12"/'],["Optimize your process","Dial in throughput, yield, color, and consistency across extraction, distillation, and post-processing.",'<path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/'],["Custom solutions","Spec, source, and configure a system around your facility, target throughput, and end product.",'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/'],["Compliance &amp; GMP","Facility readiness, SOPs, and audit prep — Lean Six Sigma and cGMP support from people who have run the floor.",'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/']];
   var steps=[["01","Tell us your goal","Share what you bought or want to build, and where you are stuck."],["02","We scope it","A clear plan — install, optimize, or spec a full solution."],["03","We get it running","Hands-on support to commission, tune, and document."]];
   return '<div class="wrap"><section style="padding-top:40px">'+
-    '<div class="crumb"><a href="#/">Home</a> <span>›</span> Consulting</div>'+
-    '<div class="head" style="max-width:680px"><span class="eyebrow">Ask the expert</span><h2 style="margin-top:8px;font-size:34px">Need help finishing a build or dialing in a process?</h2><p>Buying used equipment is only half the battle. We help you install it, optimize it, or build a custom solution — hands-on, from operators who actually run extraction and distillation lines.</p><div style="margin-top:22px"><a class="btn btn-primary" href="#/contact?item=consulting">Talk to an expert</a></div></div>'+
+    '<div class="crumb"><a href="/#/">Home</a> <span>›</span> Consulting</div>'+
+    '<div class="head" style="max-width:680px"><span class="eyebrow">Ask the expert</span><h2 style="margin-top:8px;font-size:34px">Need help finishing a build or dialing in a process?</h2><p>Buying used equipment is only half the battle. We help you install it, optimize it, or build a custom solution — hands-on, from operators who actually run extraction and distillation lines.</p><div style="margin-top:22px"><a class="btn btn-primary" href="/#/contact?item=consulting">Talk to an expert</a></div></div>'+
     '<div class="vp-grid" style="margin-top:46px">'+svcs.map(function(s){return '<div class="cat" style="cursor:default"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'+s[2]+'></svg></div><h3>'+s[0]+'</h3><p>'+s[1]+'</p></div>';}).join('')+'</div>'+
     '<div style="margin-top:54px"><div class="head" style="max-width:100%"><span class="eyebrow">How it works</span><h2 style="margin-top:8px;font-size:26px">From stuck to running</h2></div>'+
       '<div class="cat-grid" style="grid-template-columns:repeat(3,1fr)">'+steps.map(function(st){return '<div class="cat" style="cursor:default"><div style="font-family:\'DM Sans\';font-weight:700;color:var(--accent);font-size:14px;letter-spacing:.06em">'+st[0]+'</div><h3 style="margin-top:10px">'+st[1]+'</h3><p style="margin-top:6px">'+st[2]+'</p></div>';}).join('')+'</div></div>'+
-    '<div style="margin-top:50px"><div class="band"><div><span class="eyebrow">Ask the expert</span><h2 style="margin-top:6px">Have a build or process challenge?</h2><p>Tell us what you are working on — we will help you get it running, compliant, and dialed in.</p></div><a class="btn btn-primary" href="#/contact?item=consulting">Request a consult →</a></div></div>'+
+    '<div style="margin-top:50px"><div class="band"><div><span class="eyebrow">Ask the expert</span><h2 style="margin-top:6px">Have a build or process challenge?</h2><p>Tell us what you are working on — we will help you get it running, compliant, and dialed in.</p></div><a class="btn btn-primary" href="/#/contact?item=consulting">Request a consult →</a></div></div>'+
   '</section></div>';
 }
 
@@ -433,7 +470,7 @@ function web3Hidden(subject,extra){
 
 function viewSell(){
   return '<div class="wrap"><section style="padding-top:40px">'+
-    '<div class="crumb"><a href="#/">Home</a> <span>›</span> Sell Your Equipment</div>'+
+    '<div class="crumb"><a href="/#/">Home</a> <span>›</span> Sell Your Equipment</div>'+
     '<div class="contact-grid">'+
       '<div><div class="head" style="max-width:100%;margin-bottom:18px"><span class="eyebrow">Sell here</span><h2 style="margin-top:8px">Have equipment to sell?</h2><p>Tell us what you have. We buy and consign used extraction, distillation, and processing equipment — and we handle inspection, listing, and freight.</p></div>'+
         '<div class="info-card"><div class="info-row"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span><div><b>Fair, fast offers</b><span>Tell us the make/model and condition — we turn quotes around quickly.</span></div></div>'+
@@ -455,7 +492,7 @@ function whyHTML(){
     '<div class="vp-grid">'+vps.map(function(v){return '<div class="vp"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">'+v[2]+'></svg></div><h3>'+v[0]+'</h3><p>'+v[1]+'</p></div>';}).join('')+'</div></div></section>';
 }
 function sellBandHTML(){
-  return '<section style="padding-top:0"><div class="wrap"><div class="band"><div><span class="eyebrow">Sell here</span><h2 style="margin-top:6px">Have equipment to sell?</h2><p>We buy and consign used extraction, distillation, and processing equipment — inspection and freight handled.</p></div><a class="btn btn-primary" href="#/sell">Sell your equipment →</a></div></div></section>';
+  return '<section style="padding-top:0"><div class="wrap"><div class="band"><div><span class="eyebrow">Sell here</span><h2 style="margin-top:6px">Have equipment to sell?</h2><p>We buy and consign used extraction, distillation, and processing equipment — inspection and freight handled.</p></div><a class="btn btn-primary" href="/#/sell">Sell your equipment →</a></div></div></section>';
 }
 function contactHTML(prefillSlug){
   var consulting=(prefillSlug==='consulting');
@@ -463,7 +500,7 @@ function contactHTML(prefillSlug){
   var subject=item?('Quote request: '+item.title):(consulting?'Consulting inquiry — Used Extraction Co.':'New quote request — Used Extraction Co.');
   var note=item?'<div class="prefill-note">Quoting: <b>'+esc(item.title)+'</b> &nbsp;·&nbsp; we\'ll reference this exact item.</div>':(consulting?'<div class="prefill-note">Consulting inquiry — tell us about your build or process and we\'ll connect you with the right expert.</div>':'');
   var msgVal=item?('I\'m interested in: '+item.title):(consulting?'I\'d like help with: (finishing a build / optimizing a process / a custom solution)':'');
-  var extra=item?'<input type="hidden" name="listing" value="'+esc(item.title+' — #/equipment/'+item.slug)+'">':(consulting?'<input type="hidden" name="inquiry_type" value="Consulting">':'');
+  var extra=item?'<input type="hidden" name="listing" value="'+esc(item.title+' — '+SITE+listingPath(item.slug))+'">':(consulting?'<input type="hidden" name="inquiry_type" value="Consulting">':'');
   return '<section id="contact"><div class="wrap"><div class="contact-grid">'+
     '<div><div class="head" style="max-width:100%;margin-bottom:18px"><span class="eyebrow">Get in touch</span><h2 style="margin-top:8px">Request a quote</h2><p>Tell us what you\'re after and we\'ll get back within one business day.</p></div>'+
       '<div class="info-card"><div class="info-row"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.79 19.79 0 0 1 3.07 4.18 2 2 0 0 1 5.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span><div><b>(###) ###-####</b><span>Mon–Fri, 8am–5pm PT</span></div></div>'+
@@ -478,26 +515,47 @@ function contactHTML(prefillSlug){
   '</div></div></section>';
 }
 
-function setFilter(c){ window._sub=''; location.hash='#/equipment?cat='+encodeURIComponent(c); }
-function setSub(s){ var cat=parseParams().cat||'All'; location.hash='#/equipment?cat='+encodeURIComponent(cat)+'&sub='+encodeURIComponent(s); }
-function setMain(i){ document.getElementById('mainImg').innerHTML=slot((window._gal||[])[i],true); var ts=document.querySelectorAll('.thumbs .t'); for(var k=0;k<ts.length;k++){ ts[k].classList.toggle('active', +ts[k].getAttribute('data-i')===i); } }
+function setFilter(c){ window._sub=''; go('/equipment?cat='+encodeURIComponent(c)); }
+function setSub(s){ var cat=parseParams().cat||'All'; go('/equipment?cat='+encodeURIComponent(cat)+'&sub='+encodeURIComponent(s)); }
+function photoAlt(title,i,n){ return title+(n>1?' — photo '+(i+1)+' of '+n:''); }
+function setMain(i){ var gal=window._gal||[]; document.getElementById('mainImg').innerHTML=slot(gal[i],true,'',photoAlt(window._galTitle||'',i,gal.length)); var ts=document.querySelectorAll('.thumbs .t'); for(var k=0;k<ts.length;k++){ ts[k].classList.toggle('active', +ts[k].getAttribute('data-i')===i); } }
 function parseParams(){ var h=location.hash.slice(1); var qi=h.indexOf('?'); var p={}; if(qi>=0){ h.slice(qi+1).split('&').forEach(function(kv){var a=kv.split('=');p[a[0]]=decodeURIComponent(a[1]||'');}); } return p; }
 
+function viewNotFound(){
+  return '<div class="wrap"><section style="padding-top:60px"><div class="head"><span class="eyebrow">Page not found</span><h2 style="margin-top:8px">That page isn\'t here.</h2><p>It may have moved, or the machine may no longer be listed.</p></div>'+
+    '<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="/#/equipment">Browse equipment</a><a class="btn btn-outline" href="/#/">Home</a></div></section></div>';
+}
+/* Puts a view on the page. A page that was written ahead of time by the builder already holds this exact
+   markup (the builder stores its fingerprint in data-pre), and then nothing is redrawn, so photos don't blink. */
+function render(app,html){
+  var pre=app.getAttribute('data-pre');
+  if(pre){ app.removeAttribute('data-pre'); if(pre===hashOf(html.split(location.origin).join(SITE))) return; }   /* the builder draws with the live address; compare like with like on a test address too */
+  app.innerHTML=html;
+}
 function router(){
   var app=document.getElementById('app');
-  if(!LOADED){ app.innerHTML='<div class="wrap"><section><p style="color:var(--text-soft)">Loading inventory…</p></section></div>'; return; }
+  if(!LOADED) return;
+  document.documentElement.classList.remove('rt-wait');
   var h=location.hash.slice(1)||'/';
   var path=h.split('?')[0];
   var params=parseParams();
   var showBar=false;   /* the photo strip sits above the footer on the home page and the Equipment pages */
-  if(path==='/'||path===''){ app.innerHTML=viewHome(); showBar=true; }
-  else if(path==='/equipment'){ showBar=true; app.innerHTML=viewEquipment(params); var s=document.getElementById('search'); if(s){ s.addEventListener('input',function(){ window._q=this.value; var car=this.selectionStart; app.innerHTML=viewEquipment(params); var s2=document.getElementById('search'); if(s2){s2.focus(); s2.setSelectionRange(car,car);} }); } }
-  else if(path.indexOf('/equipment/')===0){ app.innerHTML=viewDetail(path.slice('/equipment/'.length)); }
-  else if(path==='/sell'){ app.innerHTML=viewSell(); }
-  else if(path==='/consulting'){ app.innerHTML=viewConsulting(); }
-  else if(path==='/contact'){ app.innerHTML=contactHTML(params.item||null); }
-  else if(path==='/why'){ app.innerHTML='<div class="wrap"><div class="crumb" style="margin-top:30px"><a href="#/">Home</a> <span>›</span> Why Us</div></div>'+whyHTML()+contactHTML(null); }
-  else { app.innerHTML=viewHome(); showBar=true; }
+  var own=pathSlug();  /* set when this is a listing's own page, /equipment/<name>/ */
+  if(own!==null){ path='/equipment/'+own; params={}; render(app,viewDetail(own)); }
+  else if(!onRoot()){ path='/not-found'; params={}; render(app,viewNotFound()); }
+  else if(path.indexOf('/equipment/')===0){
+    /* an old-style link, /#/equipment/<name>: send it to the listing's own page */
+    var old=path.slice('/equipment/'.length); try{ old=decodeURIComponent(old); }catch(e){}
+    if(bySlug(old)){ location.replace(listingPath(old)); return; }
+    render(app,viewDetail(old));
+  }
+  else if(path==='/'||path===''){ render(app,viewHome()); showBar=true; }
+  else if(path==='/equipment'){ showBar=true; render(app,viewEquipment(params)); var s=document.getElementById('search'); if(s){ s.addEventListener('input',function(){ window._q=this.value; var car=this.selectionStart; app.innerHTML=viewEquipment(params); var s2=document.getElementById('search'); if(s2){s2.focus(); s2.setSelectionRange(car,car);} }); } }
+  else if(path==='/sell'){ render(app,viewSell()); }
+  else if(path==='/consulting'){ render(app,viewConsulting()); }
+  else if(path==='/contact'){ render(app,contactHTML(params.item||null)); }
+  else if(path==='/why'){ render(app,'<div class="wrap"><div class="crumb" style="margin-top:30px"><a href="/#/">Home</a> <span>›</span> Why Us</div></div>'+whyHTML()+contactHTML(null)); }
+  else { render(app,viewHome()); showBar=true; }
   var navlinks=document.querySelectorAll('[data-nav]');
   for(var n=0;n<navlinks.length;n++){ var nm=navlinks[n].getAttribute('data-nav'); navlinks[n].classList.toggle('active', ('/'+nm)===path || (path.indexOf('/equipment')===0 && nm==='equipment')); }
   updateTankBG(path, params);
@@ -677,13 +735,13 @@ var MEDIABAR=(function(){
     for(c=0;c<copies;c++){ for(i=0;i<n;i++) html+=tile(items[i],c>0); }
     track.innerHTML=html;
     var imgs=track.querySelectorAll('img');
-    for(i=0;i<n;i++){ sets[i]={src:items[i].image,els:[]}; for(c=0;c<copies;c++) sets[i].els.push(imgs[c*n+i]); }
+    for(i=0;i<n;i++){ sets[i]={src:imgSrc(items[i].image),els:[]}; for(c=0;c<copies;c++) sets[i].els.push(imgs[c*n+i]); }
     built=true;
   }
   function show(){ bar.hidden=!(want&&built); if(want&&built){ measure(); pump(); } }
   function load(){
     asked=true;
-    fetch('gallery.json').then(function(r){ if(!r.ok) throw new Error('gallery'); return r.json(); }).then(function(d){
+    fetch('/gallery.json').then(function(r){ if(!r.ok) throw new Error('gallery'); return r.json(); }).then(function(d){
       var items=arr(d&&d.items).filter(function(x){ return x&&typeof x.image==='string'&&x.image&&x.w>0&&x.h>0; });
       if(!items.length) return;
       build(items); show();
@@ -739,13 +797,8 @@ var MEDIABAR=(function(){
 function updateMediaBar(on){ try{ MEDIABAR.update(on); }catch(e){} }
 window.addEventListener('hashchange',router);
 
-fetch('listings.json?cb='+Date.now()).then(function(r){return r.json();}).then(function(data){
-  LISTINGS=((data&&data.items)?data.items:[]).filter(function(l){return (l.status||'').toLowerCase()!=='hidden';});
-  LISTINGS.forEach(function(l){
-    if(!l.slug) l.slug=String(l.title||'item').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'');
-    l.tags=arr(l.tags); l.throughput=arr(l.throughput); l.included=arr(l.included); l.specs=arr(l.specs); l.images=arr(l.images);
-  });
-  LOADED=true; router();
+fetch('/listings.json?cb='+Date.now()).then(function(r){return r.json();}).then(function(data){
+  setListings(data); LOADED=true; router();
 }).catch(function(){ LOADED=true; LISTINGS=[]; router(); });
 </script>
 <!-- used-extraction catalog v2 -->

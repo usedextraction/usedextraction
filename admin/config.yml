@@ -84,4 +84,6 @@ collections:
                   - { label: "Value", name: "value", widget: "string" }
               - { label: "Inspection notes", name: "inspection", widget: "text", required: false }
               - { label: "Shipping & logistics", name: "logistics", widget: "text", required: false }
-              - { label: "Custom URL (optional)", name: "slug", widget: "string", required: false, hint: "Leave blank — the link is created automatically from the equipment name. Only fill this in if you want a specific custom link." }
+              - { label: "Custom URL (optional)", name: "slug", widget: "string", required: false, hint: "The last part of the page address: usedextraction.com/equipment/THIS-PART/. Leave blank and it is made from the equipment name. Once a listing is live, do not change it, or old links and Google results stop working." }
+              - { label: "Google title (optional)", name: "seo_title", widget: "string", required: false, hint: "The blue headline Google shows for this machine. Leave blank and the site writes: Equipment name for Sale | Used Extraction." }
+              - { label: "Google description (optional)", name: "seo_description", widget: "text", required: false, hint: "The one or two lines under the headline on Google. Leave blank and the Short description is used." }

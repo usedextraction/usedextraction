@@ -1,0 +1,2 @@
+# the built site (made by build/build.mjs; GitHub builds its own copy on every push)
+/_site/
