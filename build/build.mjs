@@ -214,6 +214,9 @@ write('404.html', page(['<!-- seo:start -->', '<title>Page not found | ' + NAME 
 write('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   urls.map((u) => '  <url><loc>' + esc(u) + '</loc></url>').join('\n') + '\n</urlset>\n');
 write('robots.txt', 'User-agent: *\nAllow: /\n\nSitemap: ' + SITE + '/sitemap.xml\n');
+// Cloudflare Pages reads _headers. This rule keeps the spare *.pages.dev copy of the site out of search
+// engines; the real address is not affected. Other hosts just serve it as a small text file.
+write('_headers', '# Keep the *.pages.dev copy of the site out of search results. The real address is not affected.\nhttps://:project.pages.dev/*\n  X-Robots-Tag: noindex\n');
 
 console.log('Built ' + path.relative(ROOT, OUT) + '/: home page + ' + made + ' listing pages (' + (app ? 'content written in' : 'head tags only') + '), 404.html, sitemap.xml (' + urls.length + ' addresses), robots.txt' +
   (warnings.length ? ' — ' + warnings.length + ' warning(s) above' : ''));
