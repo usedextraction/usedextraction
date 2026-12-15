@@ -167,7 +167,7 @@ const homeHead = [
   '<meta name="description" content="' + homeDesc + '">',
   ...social({ type: 'website', title: 'Used Extraction Co. — Used Extraction, Distillation & Processing Equipment', desc: homeDesc.replace(/&amp;/g, '&'), url: SITE + '/', image: homeImage }),
   ld({ '@context': 'https://schema.org', '@graph': [
-    { '@type': 'Organization', '@id': SITE + '/#org', name: NAME, alternateName: 'Used Extraction', url: SITE + '/', logo: SITE + '/icon-512.png', email: 'sales@usedextraction.com',
+    { '@type': 'Organization', '@id': SITE + '/#org', name: NAME, alternateName: 'Used Extraction', url: SITE + '/', logo: SITE + '/icon-512.png', email: 'sales@usedextraction.com', telephone: '+1-714-253-7596',
       address: { '@type': 'PostalAddress', addressLocality: 'Anaheim', addressRegion: 'CA', addressCountry: 'US' } },
     { '@type': 'WebSite', '@id': SITE + '/#site', name: 'Used Extraction', alternateName: [NAME, 'usedextraction.com'], url: SITE + '/', publisher: { '@id': SITE + '/#org' } },
   ] }),

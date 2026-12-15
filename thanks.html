@@ -21,13 +21,14 @@
   a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;background:#1670b8;color:#fff;
     padding:13px 24px;border-radius:10px;text-decoration:none}
   a:hover{background:#0f4f82}
+  a.tel,a.tel:hover{display:inline;background:none;color:inherit;padding:0;border-radius:0;font-size:inherit;white-space:nowrap}  /* the phone number: plain text that starts a call when tapped */
 </style>
 </head>
 <body>
   <div class="card">
     <div class="ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg></div>
     <h1>Thanks — we got your request</h1>
-    <p>A specialist will get back to you within one business day. If it's urgent, call us at (###) ###-####.</p>
+    <p>A specialist will get back to you within one business day. If it's urgent, call us at <a class="tel" href="tel:+17142537596">(714) 253-7596</a>.</p>
     <a href="/">← Back to inventory</a>
   </div>
 </body>
